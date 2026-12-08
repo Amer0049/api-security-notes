@@ -4,7 +4,7 @@ Reference: [OWASP API7:2023](https://api-security.owasp.org/editions/2023/en/0xa
 
 ## What it is
 
-SSRF happens when an API **fetches a remote resource from a URL supplied by the user** without validating it. An attacker can make the server send requests to internal services, cloud metadata endpoints, or other systems the attacker can't reach directly.
+SSRF occurs when an API **fetches a remote resource from a URL supplied by the user** without validating it. An attacker can make the server send requests to internal services, cloud metadata endpoints, or other systems the attacker cannot reach directly.
 
 Common places to find it: webhook registration, URL previews or link unfurling, importing from a URL (avatar, PDF, or file import), PDF generators, and integrations with third-party services.
 

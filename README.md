@@ -1,6 +1,6 @@
-# API Security Notes
+# API and Web Security Notes
 
-Personal study notes on **API security testing**. I put these together while learning web and API penetration testing. They cover the OWASP API Security Top 10 (2023), a testing checklist I follow, notes on the tools I use, and a template for future lab write-ups.
+Personal study notes on **API and web application security testing**. They cover the OWASP API Security Top 10 (2023), a defense-oriented section on modern web application attacks, a structured testing checklist, proxy tool notes, and a template for documenting findings and lab write-ups.
 
 These are **study notes and a testing methodology**. They are not write-ups of completed labs or real engagements.
 
@@ -9,11 +9,12 @@ These are **study notes and a testing methodology**. They are not write-ups of c
 ## Table of contents
 
 - [OWASP API Security Top 10 (2023)](#owasp-api-security-top-10-2023)
+- [Modern web application attacks (2026)](#modern-web-application-attacks-2026)
 - [Methodology](#methodology)
 - [Tools notes](#tools-notes)
 - [Templates](#templates)
 - [Practice labs](#practice-labs)
-- [Tools I use](#tools-i-use)
+- [References and standards](#references-and-standards)
 - [Disclaimer](#disclaimer)
 
 ## OWASP API Security Top 10 (2023)
@@ -35,9 +36,28 @@ One file per category: what it is, how to test it, vulnerable vs fixed behavior,
 
 Source: [OWASP API Security Project - Top 10 2023](https://owasp.org/API-Security/editions/2023/en/0x11-t10/)
 
+## Modern web application attacks (2026)
+
+Defense-oriented notes on current web application security topics. Each file covers the overview, why it matters, high-level checks in an authorized lab, indicators of vulnerable and secure implementations, and remediation guidance. See the [section index](web-attacks/README.md).
+
+| Topic | Notes |
+|-------|-------|
+| GraphQL security | [graphql-security.md](web-attacks/graphql-security.md) |
+| JWT and OAuth 2.0 / OIDC flaws | [jwt-and-oauth-oidc-flaws.md](web-attacks/jwt-and-oauth-oidc-flaws.md) |
+| SSRF and cloud metadata exposure | [ssrf-and-cloud-metadata.md](web-attacks/ssrf-and-cloud-metadata.md) |
+| HTTP request smuggling | [http-request-smuggling.md](web-attacks/http-request-smuggling.md) |
+| Web cache poisoning and deception | [web-cache-poisoning-and-deception.md](web-attacks/web-cache-poisoning-and-deception.md) |
+| Prototype pollution | [prototype-pollution.md](web-attacks/prototype-pollution.md) |
+| Server-side template injection | [server-side-template-injection.md](web-attacks/server-side-template-injection.md) |
+| Race conditions | [race-conditions.md](web-attacks/race-conditions.md) |
+| CORS misconfiguration | [cors-misconfiguration.md](web-attacks/cors-misconfiguration.md) |
+| File upload security | [file-upload-security.md](web-attacks/file-upload-security.md) |
+| Insecure deserialization | [insecure-deserialization.md](web-attacks/insecure-deserialization.md) |
+| LLM and AI application risks | [llm-ai-application-risks.md](web-attacks/llm-ai-application-risks.md) |
+
 ## Methodology
 
-- [API testing checklist](methodology/api-testing-checklist.md): recon, authentication and session handling, authorization, input validation, rate limiting, business logic, and reporting.
+- [API testing checklist](methodology/api-testing-checklist.md): reconnaissance, authentication and session handling, authorization, input validation, rate limiting, business logic, and reporting.
 
 ## Tools notes
 
@@ -57,12 +77,13 @@ Legal, intentionally vulnerable targets to practice on:
 - [OWASP vAPI](https://github.com/roottusk/vapi)
 - [VAmPI (Vulnerable API)](https://github.com/erev0s/VAmPI)
 
-## Tools I use
+## References and standards
 
-- **Kali Linux** as the main testing environment
-- **Burp Suite** as the intercepting proxy, for Repeater, Intruder, and extensions
-- **Proxyman**, on desktop and on my phone, for inspecting mobile app API traffic
-- I also play CTFs and am working toward the CRTP (Certified Red Team Professional) certification.
+- [OWASP API Security Project - Top 10 2023](https://owasp.org/API-Security/editions/2023/en/0x11-t10/)
+- [OWASP Top 10:2025](https://owasp.org/Top10/2025/)
+- [OWASP Top 10 for LLM Applications 2025](https://genai.owasp.org/llm-top-10/)
+- [OWASP Cheat Sheet Series](https://cheatsheetseries.owasp.org/)
+- [PortSwigger Web Security Academy](https://portswigger.net/web-security)
 
 ## Disclaimer
 

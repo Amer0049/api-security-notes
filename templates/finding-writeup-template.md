@@ -1,6 +1,6 @@
 # Finding Write-up Template
 
-Use this template for future lab write-ups or authorized test findings. Replace the placeholders in `<angle brackets>`.
+A reusable template for documenting findings from authorized tests and lab write-ups. Replace the placeholders in `<angle brackets>`.
 
 ---
 
@@ -71,4 +71,4 @@ Screenshots: `<link or path to screenshots, with tokens and personal data redact
 
 ## Lessons learned
 
-`<What I learned and what I would check next time.>`
+`<Key takeaways and what to check next time.>`

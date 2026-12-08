@@ -1,6 +1,6 @@
 # API Testing Checklist
 
-A checklist I use to keep API tests structured. Use it only on systems you own or are authorized to test, or in legal practice labs.
+A structured checklist for keeping API security tests consistent and thorough. Use it only on systems you own or are authorized to test, or in legal practice labs.
 
 ## 0. Before testing
 
@@ -10,7 +10,7 @@ A checklist I use to keep API tests structured. Use it only on systems you own o
 - [ ] Set the proxy (Burp Suite or Proxyman) and confirm HTTPS interception works
 - [ ] Take notes as you go, using the [finding write-up template](../templates/finding-writeup-template.md)
 
-## 1. Recon and endpoint discovery
+## 1. Reconnaissance and endpoint discovery
 
 - [ ] Identify API base URLs and versions (`/api/v1/`, `/api/v2/`, host names)
 - [ ] Find documentation: OpenAPI/Swagger (`/swagger.json`, `/openapi.json`), Postman collections, GraphQL introspection

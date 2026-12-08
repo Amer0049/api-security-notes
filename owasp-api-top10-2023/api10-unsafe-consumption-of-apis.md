@@ -16,7 +16,7 @@ This category is often easier to review in **code and design** than to test from
 2. **Check transport security:** is every third-party call made over TLS with certificate validation? Look for `http://` URLs in configs, mobile apps, or responses.
 3. **Check redirects:** does the application follow redirects from third parties to other hosts?
 4. **Check timeouts and resource limits** on third-party calls, to avoid hanging requests.
-5. **Look for reflected third-party data** in responses that isn't encoded or validated, which could lead to injection (SQL, NoSQL, XSS in web views).
+5. **Look for reflected third-party data** in responses that is not encoded or validated, which could lead to injection (SQL, NoSQL, XSS in web views).
 6. **In a lab with source code**, review how third-party responses are parsed, validated, and stored.
 
 Example of where third-party data flows into the application:
@@ -51,5 +51,5 @@ db.save(address)
 - Assess the security posture of third-party providers.
 - Use TLS for all interactions and validate certificates.
 - Validate and sanitize all data received from third parties against a strict schema.
-- Maintain an allow-list of trusted locations and don't blindly follow redirects.
+- Maintain an allow-list of trusted locations and do not blindly follow redirects.
 - Set timeouts and limit the resources used when processing third-party responses.

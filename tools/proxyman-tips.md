@@ -1,8 +1,8 @@
 # Proxyman Tips for API Testing (Desktop and Mobile)
 
-Personal notes on using Proxyman to inspect API traffic, especially from mobile apps. Based on the official [Proxyman documentation](https://proxyman.com/docs/).
+Study notes on using Proxyman to inspect API traffic, especially from mobile apps. Based on the official [Proxyman documentation](https://proxyman.com/docs/).
 
-## Why I use Proxyman
+## Why Proxyman
 
 - It has a clean interface for viewing HTTP/HTTPS requests and responses, with JSON formatting.
 - It works well for **mobile app API testing**: proxying an iPhone through Proxyman on the Mac, or using the standalone Proxyman for iOS app.
@@ -19,13 +19,13 @@ Source: [Proxyman - iOS Device setup](https://proxyman.com/docs/debug-devices/io
    - **Authentication:** off
 3. On the iPhone, open `http://proxy.man/ssl` (or `http://cert.proxyman.io`) in Safari to download the Proxyman certificate profile.
 4. **Install** the profile: **Settings > Profile Downloaded > Proxyman CA > Install**.
-5. **Trust** the certificate: **Settings > General > About > Certificate Trust Settings > enable Proxyman CA**. Installing the profile alone doesn't enable trust.
+5. **Trust** the certificate: **Settings > General > About > Certificate Trust Settings > enable Proxyman CA**. Installing the profile alone does not enable trust.
 6. In Proxyman, enable **SSL Proxying** for the API domains you want to inspect.
 
 Notes:
 
 - Turn off VPN apps on the Mac and the phone while proxying, because they conflict with the Wi-Fi proxy setting.
-- If `proxy.man` doesn't load, forget the Wi-Fi network, reconnect, and make sure Proxyman is running.
+- If `proxy.man` does not load, forget the Wi-Fi network, reconnect, and make sure Proxyman is running.
 - If requests appear but HTTPS fails, re-check that the certificate is both installed and trusted.
 - The iOS Simulator has a separate guide, since it shares the Mac's network settings.
 
@@ -41,7 +41,7 @@ Source: [Proxyman for iOS](https://proxyman.com/docs/proxyman-ios/vpn-and-proxym
 ## Certificate notes
 
 - Installing a trusted root CA lets that proxy decrypt HTTPS traffic. **Only install your own proxy certificate on test devices.**
-- **Remove the proxy certificate and turn off the Wi-Fi proxy (or local VPN) when you finish testing**, so normal traffic isn't intercepted.
+- **Remove the proxy certificate and turn off the Wi-Fi proxy (or local VPN) when you finish testing**, so normal traffic is not intercepted.
 - **Certificate pinning:** some mobile apps pin the server certificate or public key and refuse connections through a proxy. In that case HTTPS requests fail even with the certificate installed and trusted. Only work around pinning on apps you own or are authorized to test.
 - Managed or corporate devices may restrict installing certificates. Follow your organization's policy.
 

@@ -4,7 +4,7 @@ Reference: [OWASP API9:2023](https://api-security.owasp.org/editions/2023/en/0xa
 
 ## What it is
 
-The organization doesn't have a complete, up-to-date inventory of its APIs and hosts. This leads to:
+The organization does not have a complete, up-to-date inventory of its APIs and hosts. This leads to:
 
 - **Old API versions** that are still running without patches or with weaker security (for example, `/api/v1/` still works after `/api/v3/` was released)
 - **Shadow or undocumented endpoints** that nobody tracks
@@ -57,5 +57,5 @@ HTTP/1.1 410 Gone
 - Keep an inventory of all API hosts, versions, environments, and who owns them, and document what data each one handles.
 - Document every API, including authentication, errors, redirects, rate limiting, and data sensitivity.
 - Retire old versions on a schedule, or apply the same security controls to them.
-- Restrict non-production environments (network access, authentication) and don't use real production data there.
-- Protect API documentation so it isn't publicly exposed unless intended.
+- Restrict non-production environments (network access, authentication) and do not use real production data there.
+- Protect API documentation so it is not publicly exposed unless intended.

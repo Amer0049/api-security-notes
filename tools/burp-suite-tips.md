@@ -1,6 +1,6 @@
 # Burp Suite Tips for API Testing
 
-Personal notes on using Burp Suite to test APIs. Menu names can differ slightly between Burp versions and editions (Community vs Professional).
+Study notes on using Burp Suite to test APIs. Menu names can differ slightly between Burp versions and editions (Community vs Professional).
 
 ## Proxy setup
 
@@ -56,4 +56,4 @@ Tip: duplicate the Repeater tab for each test case and rename tabs by test (for 
 
 - Keep a project file per target or lab so history is saved (Professional saves projects; Community keeps temporary projects).
 - Redact tokens and personal data in screenshots before sharing notes.
-- Don't run aggressive Intruder attacks against systems without explicit permission.
+- Do not run aggressive Intruder attacks against systems without explicit permission.

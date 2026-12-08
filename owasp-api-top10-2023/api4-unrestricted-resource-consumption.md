@@ -4,7 +4,7 @@ Reference: [OWASP API4:2023](https://api-security.owasp.org/editions/2023/en/0xa
 
 ## What it is
 
-The API doesn't limit how much CPU, memory, storage, bandwidth, or paid third-party usage (SMS, email, payments) a client can use. This can lead to denial of service or higher operating costs.
+The API does not limit how much CPU, memory, storage, bandwidth, or paid third-party usage (SMS, email, payments) a client can use. This can lead to denial of service or higher operating costs.
 
 Typical causes: no rate limits, no maximum page size, no upload size limit, expensive queries (deep GraphQL queries or batching), and unlimited calls to paid services.
 

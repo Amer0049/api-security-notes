@@ -52,7 +52,7 @@ Cache-Control: no-store
 
 - Harden and patch every part of the stack, and remove unused features, endpoints, and sample apps.
 - Use a repeatable, automated configuration process, and review it regularly.
-- Restrict CORS to trusted origins, and don't combine reflected origins with credentials.
+- Restrict CORS to trusted origins, and do not combine reflected origins with credentials.
 - Return generic error messages to clients and log details on the server.
 - Enforce TLS for all traffic and set appropriate security headers.
 - Limit HTTP methods to those each endpoint needs.

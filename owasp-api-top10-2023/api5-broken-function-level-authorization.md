@@ -4,7 +4,7 @@ Reference: [OWASP API5:2023](https://api-security.owasp.org/editions/2023/en/0xa
 
 ## What it is
 
-The API doesn't check whether the caller is allowed to use a **function or action**, usually an administrative one. BOLA is about *which object* you can access. BFLA is about *which action* you can perform.
+The API does not check whether the caller is allowed to use a **function or action**, usually an administrative one. BOLA is about *which object* you can access. BFLA is about *which action* you can perform.
 
 Examples: a regular user calling `DELETE /api/admin/users/7`, accessing `/api/v1/admin/reports`, or switching the HTTP method from `GET` to `PUT` on an endpoint meant for staff.
 

@@ -4,7 +4,7 @@ Reference: [OWASP API1:2023](https://api-security.owasp.org/editions/2023/en/0xa
 
 ## What it is
 
-An endpoint takes an object identifier (an order ID, user ID, document ID, and so on) and returns or modifies that object **without checking that the caller is allowed to access it**. The user is authenticated, but the server doesn't check ownership or permissions on the specific object. This is also called an Insecure Direct Object Reference (IDOR).
+An endpoint takes an object identifier (an order ID, user ID, document ID, and so on) and returns or modifies that object **without checking that the caller is allowed to access it**. The user is authenticated, but the server does not check ownership or permissions on the specific object. This is also called an Insecure Direct Object Reference (IDOR).
 
 Examples: `/api/orders/1042`, `/api/users/7/profile`, `?account_id=`, IDs in JSON bodies, GraphQL arguments, and file names in download endpoints.
 
@@ -46,11 +46,11 @@ Content-Type: application/json
 {"error": "You are not authorized to access this resource"}
 ```
 
-Some APIs return `404 Not Found` on purpose so they don't confirm that the object exists.
+Some APIs return `404 Not Found` on purpose so they do not confirm that the object exists.
 
 ## Remediation
 
 - Enforce authorization **on the server for every request** that takes an object ID. Check that the object belongs to, or is shared with, the authenticated user.
 - Use a centralized authorization layer or policy (for example, in middleware) instead of scattered checks.
-- Prefer unguessable IDs (UUIDv4) as defense in depth. They don't replace authorization checks.
+- Prefer unguessable IDs (UUIDv4) as defense in depth. They do not replace authorization checks.
 - Add automated tests that try to access objects across users.
